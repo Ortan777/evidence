@@ -4,8 +4,8 @@
 from fastapi import APIRouter, HTTPException
 from fastapi.responses import FileResponse
 from pydantic import BaseModel
-from services.pdf_service import generate_report
-from database.mongo import evidence_collection
+from backend.services.pdf_service import generate_report
+from backend.database.mongo import evidence_collection
 import os
 
 router = APIRouter(

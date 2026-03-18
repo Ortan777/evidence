@@ -2,7 +2,7 @@
 # API endpoint for uploading and analyzing images
 
 from fastapi import APIRouter, UploadFile, File, HTTPException
-from services.image_service import extract_metadata
+from backend.services.image_service import extract_metadata
 import shutil
 import os
 

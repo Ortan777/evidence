@@ -3,7 +3,7 @@
 
 from fastapi import APIRouter
 from pydantic import BaseModel
-from services.graph_service import (
+from backend.services.graph_service import(
     add_connection,
     get_network_data,
     get_user_connections,

@@ -3,10 +3,10 @@
 
 from fastapi import APIRouter, HTTPException
 from pydantic import BaseModel
-from services.nlp_service import analyze_text_full
-from services.risk_engine import calculate_risk_score
-from models.evidence import create_evidence_document
-from database.mongo import evidence_collection
+from backend.services.nlp_service import analyze_text_full
+from backend.services.risk_engine import calculate_risk_score
+from backend.models.evidence import create_evidence_document
+from backend.database.mongo import evidence_collection
 from datetime import datetime
 
 router = APIRouter(

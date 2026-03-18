@@ -4,13 +4,13 @@ from fastapi.staticfiles import StaticFiles
 from fastapi.middleware.cors import CORSMiddleware
 from contextlib import asynccontextmanager
 from dotenv import load_dotenv
-from database.mongo import check_connection
-from routes.analysis import router as analysis_router
-from routes.evidence import router as evidence_router
-from routes.network import router as network_router
-from routes.reports import router as reports_router
-from routes.suspects import router as suspects_router
-from routes.image_analysis import router as image_router
+from backend.database.mongo import check_connection
+from backend.routes.analysis import router as analysis_router
+from backend.routes.evidence import router as evidence_router
+from backend.routes.network import router as network_router
+from backend.routes.reports import router as reports_router
+from backend.routes.suspects import router as suspects_router
+from backend.routes.image_analysis import router as image_router
 import os
 
 load_dotenv()
